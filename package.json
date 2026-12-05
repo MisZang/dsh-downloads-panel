@@ -1,0 +1,24 @@
+{
+  "name": "@miszang/dsh-downloads-panel",
+  "version": "1.1.0",
+  "description": "Downloads panel for DeepSeek Harness: a Downloads entry in the left toolbar with live progress from the browser DevTools protocol, agent (model-initiated) download tracking, per-file saved paths, and a settings section to manage the download directory.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
+  "dsh": {
+    "engines": { "dsh": ">=0.2.0-rc.2 <0.3.0-0" },
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MisZang/dsh-downloads-panel.git"
+  }
+}

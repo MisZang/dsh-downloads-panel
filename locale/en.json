@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Downloads panel",
+    "description": "Adds a Downloads entry to the left toolbar: live progress for browser and agent-initiated downloads (DevTools protocol + temp-dir scan), saved-path reveal per file, and a Download manager settings section to configure the save directory.",
+    "detail": "docs/DETAIL.md"
+  }
+}
